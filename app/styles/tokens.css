@@ -1,0 +1,42 @@
+/* Color Styles */
+@theme {
+  --color-background-dark: #050624;
+  --color-background-light: #f9f6f4;
+  --color-text-hierarchy: #9ea3b1;
+  --color-info-page-text: #5b6073;
+  --color-inactive-text: #797877;
+  --color-text: #393938;
+  --color-disabled-text: #777675;
+  --color-contrast-text: #666666;
+  --color-white: #fffffe;
+  --color-black: #000009;
+  --color-error: #dc4c44;
+  --color-success: #377f56;
+  --color-gray-400: #d9d5d2;
+  --color-gray-500: #949595;
+  --color-gray-600: #4b4c4d;
+  --color-primary: #2f968f;
+  --color-primary-shade: #1f7872;
+  --color-primary-dark: #0f313e;
+  --color-primary-light: #badcb2;
+  --color-secondary-blue-light: #86b6c3;
+  --color-secondary-pink: #ef89c4;
+  --color-secondary-orange: #f7c548;
+  --color-secondary-brown-soil: #dccfb1;
+  --color-secondary-brown-compost: #bba879;
+  --color-secondary-brown-compost-shadow: #b29a61;
+  --color-secondary-brown-twig: #a3842d;
+  --color-secondary-brown-branch: #8d7334;
+  --color-secondary-brown-log: #61511e;
+  --color-secondary-brown-trunk: #2a2211;
+  --color-secondary-green-green-sprout: #b5dc69;
+  --color-secondary-green-green-leaf: #7fc52a;
+  --color-secondary-green-green-stalk: #509c21;
+  --color-secondary-green-green-stem: #156112;
+  --color-flowkit-purple: #7b61ff;
+  --color-flowkit-charcoal: #222222;
+  --color-flowkit-red: #fc5555;
+  --color-flowkit-green: #29cc6a;
+  --color-flowkit-blue: #0099ff;
+  --color-flowkit-white: #ffffff;
+}
